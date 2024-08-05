@@ -4,7 +4,7 @@ Hello! Here we collect some common troubleshooting tips when Batchalign doesn't 
 First, to confirm your error, run Batchalign in debug mode:
 
 ```bash
-batchalign -vvvv [verb] [arguments
+batchalign -vvvv [verb] [arguments]
 ```
 
 for instance:
