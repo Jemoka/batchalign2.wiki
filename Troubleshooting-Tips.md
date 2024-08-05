@@ -17,7 +17,9 @@ If you encounter an error, identify the **last line** of the Batchalign error ou
 
 Once you have done this, scroll down to the matching error type to learn more.
 
-# ConnectTimeout
+# Tips
+
+## ConnectTimeout
 
 ```python
 ConnectionTimeout: (MaxRetryError("HTTPSConnectionPool(host='[some website]')")
@@ -27,10 +29,10 @@ where `some website` is usually `huggingface.co` or `api.rev.ai`.
 
 This means we cannot reach the servers—the former, Huggingface, for model serving and the latter, Rev.AI, for ASR. Ensure those websites are accessible from the device where you are running Batchalign + also for your institution.
 
-# `pip: command not found` or `pip3: command not found`
+## `pip: command not found` or `pip3: command not found`
 It is unfortunately difficult for us to provide a general command for installation that works across all systems. If your system reports either `pip` or `pip3` as not found, and you are sure *Python below 3.11 and above 3.8` is installed, try the other `pip` command. For instance, if you used `pip`, try using `pip3`.
 
-# `batchalign: command not found` on Windows
+## `batchalign: command not found` on Windows
 Try using 
 
 ```
