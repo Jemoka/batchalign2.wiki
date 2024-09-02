@@ -50,4 +50,4 @@ Run the following commands:
 
 - `curl https://bootstrap.pypa.io/ez_setup.py | python`
 - `curl https://bootstrap.pypa.io/get-pip.py | python`
-- ptionally, you can add the path to your environment so that you can use `pip` anywhere. It's somewhere like `C:\Python33\Scripts`.
+- Optionally, you can add the path to your environment so that you can use `pip` anywhere. It's somewhere like `C:\Python33\Scripts`.
